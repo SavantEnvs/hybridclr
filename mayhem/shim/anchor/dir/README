@@ -1,0 +1,2 @@
+libil2cpp/utils/Il2CppHashSet.h and Il2CppHashMap.h include "../../external/google/sparsehash/...".
+build.sh passes -I mayhem/shim/anchor/dir so that path resolves to mayhem/shim/external/.

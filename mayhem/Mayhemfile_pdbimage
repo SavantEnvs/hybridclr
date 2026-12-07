@@ -1,0 +1,9 @@
+project: savantenvs/hybridclr
+target: pdbimage
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdbimage/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_pdbimage
+    libfuzzer: true
+    timeout: 10

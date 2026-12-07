@@ -1,0 +1,9 @@
+project: savantenvs/hybridclr
+target: rawimage
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rawimage/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_rawimage
+    libfuzzer: true
+    timeout: 10
